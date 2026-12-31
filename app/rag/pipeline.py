@@ -161,8 +161,8 @@ class RAGPipeline:
         if llm_error is not None:
             _, citations = build_citations("", context, question)
             return AnswerResult(
-                answer="The language model is not reachable right now, so here are the most relevant passages "
-                "from your documents instead.",
+                answer="The language model could not produce an answer (see the note for the reason), so here are "
+                "the most relevant passages from your documents instead.",
                 status="llm_unavailable",
                 citations=citations,
                 notice=llm_error.message,

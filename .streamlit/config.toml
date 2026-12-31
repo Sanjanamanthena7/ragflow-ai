@@ -1,5 +1,9 @@
 [server]
 headless = true
+# Only this computer can open the dashboard. Without this line Streamlit listens on every network
+# interface, so anyone on the same Wi-Fi could reach the sign-in page. To share it on purpose, run
+# `streamlit run frontend/streamlit_app.py --server.address 0.0.0.0` (and use HTTPS in front of it).
+address = "127.0.0.1"
 # Upper bound for the browser widget. The Documents page shows the API's real limit
 # (MAX_UPLOAD_MB, 25 by default); raise this value too if you raise that setting above 200.
 maxUploadSize = 200

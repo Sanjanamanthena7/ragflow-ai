@@ -21,7 +21,7 @@ TAGLINE = "Turn Your Documents into Intelligent Conversations."
 # Colours are semi-transparent so the same CSS works on the light and the dark theme.
 CSS = """
 <style>
-.block-container {padding-top: 2.2rem; padding-bottom: 3rem; max-width: 1180px;}
+.block-container {padding-top: 4.6rem; padding-bottom: 3rem; max-width: 1180px;}
 h1, h2, h3 {letter-spacing: -0.01em;}
 .rf-hero {background: linear-gradient(120deg, #4B4BC8 0%, #7A5BE0 55%, #B05BD6 100%); color: #fff;
   border-radius: 1.1rem; padding: 1.4rem 1.6rem; margin-bottom: 1.2rem;}

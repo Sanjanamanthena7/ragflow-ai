@@ -12,6 +12,24 @@ computer.
 > numbers), but it has **not** had an independent security review or a production deployment test, so do not
 > expose it to the internet as-is. See [Known limitations](#known-limitations).
 
+## Screenshots
+
+Taken from the running app (Streamlit dashboard + FastAPI + ChromaDB + Ollama) with the five synthetic sample
+documents indexed using the real embedding model. The answer was written by the real `qwen3:4b` model on a
+CPU-only laptop; the sign-in is a throw-away demo account.
+
+![Chat: a cited answer with its sources](docs/screenshots/04-chat.png)
+
+*Chat – the answer cites `[3]` (`hr_policy.pdf`, page 1) and shows the matching passage, the other passages that
+were retrieved but not used, a confidence label and timings. This answer took 409 s because `qwen3:4b` is a
+reasoning model running on a CPU (see [section 12](#12-download-a-model)); a non-reasoning model is much faster.*
+
+| | |
+|---|---|
+| ![Dashboard](docs/screenshots/02-dashboard.png)<br>**Dashboard** – service status, totals, recent documents and questions | ![Documents](docs/screenshots/03-documents.png)<br>**Documents** – upload, live status, chunk counts, reprocess and delete |
+| ![Retrieval Lab](docs/screenshots/05-retrieval-lab.png)<br>**Retrieval Lab** – semantic, keyword (BM25) and fused scores for every passage | ![Analytics](docs/screenshots/06-analytics.png)<br>**Analytics** – usage and latency (the numbers come from just two demo questions) |
+| ![Dark theme](docs/screenshots/07-chat-dark.png)<br>**Dark theme** – a question the documents cannot answer is refused in 23 ms, before the model is called | ![Sign in](docs/screenshots/01-login.png)<br>**Sign in / create account** |
+
 ## Contents
 
 1. [Introduction](#1-introduction) · 2. [The problem](#2-the-problem) · 3. [The solution](#3-the-solution) ·
@@ -143,7 +161,7 @@ ragflow-ai/
 ├── sample_documents/         Five synthetic documents (PDF, DOCX, TXT, MD, MD)
 ├── scripts/                  Sample-document generator, ZIP builder
 ├── tests/                    Pytest suites
-├── docs/                     Architecture notes and diagram, publishing guide
+├── docs/                     Architecture notes and diagram, publishing guide, screenshots/
 ├── data/                     Created at run time (database, uploads, vectors) – never committed
 ├── .streamlit/config.toml    Light and dark themes
 ├── .env.example              Every setting, documented
@@ -324,7 +342,8 @@ Terminal 2 (activate the virtual environment again in this window):
 streamlit run frontend/streamlit_app.py
 ```
 
-Open <http://localhost:8501>. The sidebar menu has Dashboard, Documents, Chat, Analytics, Retrieval Lab and
+Open <http://localhost:8501>. The dashboard listens on this computer only (`address = "127.0.0.1"` in
+`.streamlit/config.toml`); the API does the same by default. The sidebar menu has Dashboard, Documents, Chat, Analytics, Retrieval Lab and
 Settings. For dark mode use the **⋮** menu (top right) → **Settings** → **Theme**. If the backend is on another
 address, set `API_BASE_URL` in `.env`.
 
@@ -383,7 +402,7 @@ $env:RUN_OLLAMA_TESTS = "1"; python -m pytest tests/test_ollama_integration.py -
 
 **Last results (31 Dec 2026, Windows 10, Python 3.15.0):**
 
-- `python -m pytest` (everything except the opt-in Ollama tests): **211 passed, 2 skipped** in about 2½ minutes
+- `python -m pytest` (everything except the opt-in Ollama tests): **211 passed, 2 skipped** in 1½–2½ minutes (re-run after the final changes: 85 s)
   (the 2 skipped are the Ollama integration tests, which need `RUN_OLLAMA_TESTS=1`).
 - The Ollama integration tests (`RUN_OLLAMA_TESTS=1`, real `qwen3:4b` + real embeddings + ChromaDB through the
   API): **2 passed** in 8½ minutes.
