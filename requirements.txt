@@ -1,0 +1,29 @@
+# RAGFlow AI - runtime dependencies (exact versions that were tested together).
+# Install with:  pip install -r requirements.txt
+#
+# If pip stops with "No matching distribution found for onnxruntime" (this happens
+# on very new Python versions such as 3.15), use requirements-no-onnx.txt instead.
+# See README.md -> "Common errors and troubleshooting".
+
+# --- Backend API ---
+fastapi==0.170.8
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-multipart==0.0.37
+
+# --- Frontend ---
+streamlit==1.69.0
+requests==2.34.2
+
+# --- RAG: LangChain pieces, local LLM, embeddings, vector store, keyword search ---
+langchain-core==1.9.8
+langchain-text-splitters==1.2.0
+langchain-ollama==1.2.0
+sentence-transformers==6.3.0
+chromadb==1.5.9
+rank-bm25==0.2.2
+
+# --- Document parsing ---
+pymupdf==1.28.2
+python-docx==1.2.0

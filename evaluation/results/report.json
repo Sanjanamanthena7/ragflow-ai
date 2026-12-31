@@ -1,0 +1,4877 @@
+{
+  "meta": {
+    "generated_at": "2026-12-31 09:03 UTC",
+    "documents": 5,
+    "chunks": 62,
+    "chunk_size": 800,
+    "chunk_overlap": 120,
+    "top_k": 5,
+    "n_answerable": 32,
+    "n_unanswerable": 6,
+    "n_followups": 4,
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "llm": "qwen3:4b",
+    "llm_run": true,
+    "judge_run": false,
+    "llm_rewrite_run": false,
+    "answer_limit": 3,
+    "machine": "Windows 10, CPU only",
+    "python": "3.15.0",
+    "duration_s": 1933.6
+  },
+  "retrieval": {
+    "semantic": {
+      "precision@k": 0.19375,
+      "recall@k": 0.96875,
+      "hit_rate@k": 0.96875,
+      "mrr": 0.921875,
+      "context_relevance_proxy": 0.40322012638419447,
+      "avg_latency_ms": 63.85272812491394,
+      "p95_latency_ms": 153.64899999985937,
+      "rows": [
+        {
+          "id": "q01",
+          "category": "factual",
+          "question": "How many days of paid annual leave does a full-time employee get each year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "context_relevance": 0.5297173647712657,
+          "best_relevance": 0.5895649790763855,
+          "confidence": "high",
+          "latency_ms": 45.32239999934973,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "category": "paraphrase",
+          "question": "How much vacation time do staff receive annually?",
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "context_relevance": 0.40365435912194103,
+          "best_relevance": 0.42451393604278564,
+          "confidence": "medium",
+          "latency_ms": 23.365799999737646,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "category": "factual",
+          "question": "How many unused leave days can be carried forward to the next year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5432130300217157,
+          "best_relevance": 0.6593344807624817,
+          "confidence": "high",
+          "latency_ms": 23.91650000026857,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "category": "factual",
+          "question": "How long is maternity leave for the first two children?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.4581293496922602,
+          "best_relevance": 0.6736709475517273,
+          "confidence": "high",
+          "latency_ms": 22.940899999412068,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "category": "multi_fact",
+          "question": "How long is the probation period and can it be extended?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.38531314746158246,
+          "best_relevance": 0.6016934514045715,
+          "confidence": "high",
+          "latency_ms": 23.776699999871198,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "category": "factual",
+          "question": "What notice period applies to employees at level L4 and above?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.49370076441483085,
+          "best_relevance": 0.6270402669906616,
+          "confidence": "high",
+          "latency_ms": 28.926799999680952,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "category": "factual",
+          "question": "On which days do employees work from the office under the hybrid model?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "context_relevance": 0.5207274557992443,
+          "best_relevance": 0.6515658497810364,
+          "confidence": "high",
+          "latency_ms": 40.03370000009454,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "category": "factual",
+          "question": "How quickly does the Internal Committee acknowledge a harassment complaint?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3956543793259101,
+          "best_relevance": 0.6205293536186218,
+          "confidence": "high",
+          "latency_ms": 21.892900000239024,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "category": "paraphrase",
+          "question": "When do employees receive their yearly performance bonus?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.4356689164247608,
+          "best_relevance": 0.6763702630996704,
+          "confidence": "high",
+          "latency_ms": 26.096200000210956,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "category": "factual",
+          "question": "How many days does the full and final settlement take after the last working day?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.40618422258531667,
+          "best_relevance": 0.5813979506492615,
+          "confidence": "high",
+          "latency_ms": 46.11430000022665,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "category": "factual",
+          "question": "How much is the home office allowance per month?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.40385066384473056,
+          "best_relevance": 0.6655107736587524,
+          "confidence": "high",
+          "latency_ms": 23.86079999996582,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "category": "factual",
+          "question": "What is the referral bonus for roles at level L4 and above?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.4389849974638822,
+          "best_relevance": 0.6085067391395569,
+          "confidence": "high",
+          "latency_ms": 35.596499999883235,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "category": "factual",
+          "question": "What average interview score does a candidate need to move forward?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3909645644746059,
+          "best_relevance": 0.562527060508728,
+          "confidence": "high",
+          "latency_ms": 35.382600000048114,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "category": "multi_fact",
+          "question": "How many technical interview rounds are there and how long is each?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5501603894106062,
+          "best_relevance": 0.6915348768234253,
+          "confidence": "high",
+          "latency_ms": 120.54129999978613,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "category": "factual",
+          "question": "For how many days is an offer letter valid?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.35334205817779785,
+          "best_relevance": 0.4488985538482666,
+          "confidence": "medium",
+          "latency_ms": 38.70129999995697,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "category": "factual",
+          "question": "What does background verification check?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.30277906537804655,
+          "best_relevance": 0.5189638137817383,
+          "confidence": "medium",
+          "latency_ms": 39.77260000010574,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "category": "factual",
+          "question": "What is the target time-to-hire?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5501854738953005,
+          "best_relevance": 0.659527063369751,
+          "confidence": "high",
+          "latency_ms": 44.702399999550835,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "category": "multi_fact",
+          "question": "Who founded Lumina Dynamics and in which year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "context_relevance": 0.5546366716464648,
+          "best_relevance": 0.6588744521141052,
+          "confidence": "high",
+          "latency_ms": 43.85790000014822,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "category": "factual",
+          "question": "Which office has the most employees?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.37463391576691746,
+          "best_relevance": 0.4539753198623657,
+          "confidence": "medium",
+          "latency_ms": 28.154300000096555,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "category": "factual",
+          "question": "What revenue did the company report for the financial year ending 31 March 2026?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.30764337853296564,
+          "best_relevance": 0.4779340624809265,
+          "confidence": "medium",
+          "latency_ms": 27.90480000021489,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "category": "exact_term",
+          "question": "Who is the Chief Financial Officer?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2725790917579524,
+          "best_relevance": 0.4409515857696533,
+          "confidence": "medium",
+          "latency_ms": 26.016799999524665,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "category": "factual",
+          "question": "What is the maximum hotel reimbursement per night in metro cities?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.4063394939062195,
+          "best_relevance": 0.5757015943527222,
+          "confidence": "high",
+          "latency_ms": 35.72170000006736,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "category": "paraphrase",
+          "question": "How fast must I tell IT if my work laptop goes missing?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3444628727199926,
+          "best_relevance": 0.5442290902137756,
+          "confidence": "medium",
+          "latency_ms": 45.62619999978779,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "category": "factual",
+          "question": "How much is the annual learning budget per employee?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.40484288346872555,
+          "best_relevance": 0.6305840015411377,
+          "confidence": "high",
+          "latency_ms": 41.14029999982449,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "category": "factual",
+          "question": "How many characters must a password have at minimum?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.25381383306743954,
+          "best_relevance": 0.5233189463615417,
+          "confidence": "medium",
+          "latency_ms": 225.29320000012376,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q26",
+          "category": "factual",
+          "question": "Who has to approve an expense claim of INR 50,000?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3996773025695997,
+          "best_relevance": 0.5715405344963074,
+          "confidence": "high",
+          "latency_ms": 75.5036000000473,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q27",
+          "category": "factual",
+          "question": "How many API requests per minute does the Standard plan allow?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3992889822481206,
+          "best_relevance": 0.6943871974945068,
+          "confidence": "high",
+          "latency_ms": 153.64899999985937,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q28",
+          "category": "exact_term",
+          "question": "What does error code E2004 mean?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2799461647733192,
+          "best_relevance": 0.4052690267562866,
+          "confidence": "medium",
+          "latency_ms": 470.0161999999182,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "category": "factual",
+          "question": "How many times is a failed webhook delivery retried?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.39163838830397896,
+          "best_relevance": 0.5963255167007446,
+          "confidence": "high",
+          "latency_ms": 48.693199999434,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "category": "factual",
+          "question": "How long are database backups kept?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3218823328904782,
+          "best_relevance": 0.6584823727607727,
+          "confidence": "high",
+          "latency_ms": 97.12100000069768,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q31",
+          "category": "factual",
+          "question": "How quickly does the on-call engineer respond to a SEV1 incident?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.38727628314068524,
+          "best_relevance": 0.6467883586883545,
+          "confidence": "high",
+          "latency_ms": 53.327599999647646,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "category": "paraphrase",
+          "question": "How do I verify that a webhook really came from the platform?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.24215224723756607,
+          "best_relevance": 0.49050164222717285,
+          "confidence": "medium",
+          "latency_ms": 30.317799999465933,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        }
+      ]
+    },
+    "keyword (BM25)": {
+      "precision@k": 0.19375,
+      "recall@k": 0.96875,
+      "hit_rate@k": 0.96875,
+      "mrr": 0.9166666666666666,
+      "context_relevance_proxy": 0.34137431708259025,
+      "avg_latency_ms": 1.0954374999698757,
+      "p95_latency_ms": 0.8529999995516846,
+      "rows": [
+        {
+          "id": "q01",
+          "category": "factual",
+          "question": "How many days of paid annual leave does a full-time employee get each year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5132450998416107,
+          "best_relevance": 0.8,
+          "confidence": "high",
+          "latency_ms": 18.673099999432452,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "category": "paraphrase",
+          "question": "How much vacation time do staff receive annually?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "context_relevance": 0.28256062741337495,
+          "best_relevance": 0.3333333333333333,
+          "confidence": "low",
+          "latency_ms": 0.5023000003347988,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "category": "factual",
+          "question": "How many unused leave days can be carried forward to the next year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5064173512411184,
+          "best_relevance": 0.875,
+          "confidence": "high",
+          "latency_ms": 0.5719999999200809,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "category": "factual",
+          "question": "How long is maternity leave for the first two children?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3627127654177184,
+          "best_relevance": 0.8333333333333334,
+          "confidence": "high",
+          "latency_ms": 0.6054000004951376,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "category": "multi_fact",
+          "question": "How long is the probation period and can it be extended?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3052487374648051,
+          "best_relevance": 0.75,
+          "confidence": "high",
+          "latency_ms": 0.36050000016984995,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "category": "factual",
+          "question": "What notice period applies to employees at level L4 and above?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3479956401169755,
+          "best_relevance": 0.8333333333333334,
+          "confidence": "high",
+          "latency_ms": 0.4963999999745283,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "category": "factual",
+          "question": "On which days do employees work from the office under the hybrid model?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.4910085295843761,
+          "best_relevance": 1.0,
+          "confidence": "high",
+          "latency_ms": 0.5314999998518033,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "category": "factual",
+          "question": "How quickly does the Internal Committee acknowledge a harassment complaint?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3141709717104985,
+          "best_relevance": 0.6666666666666666,
+          "confidence": "high",
+          "latency_ms": 0.4158000001552864,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "category": "paraphrase",
+          "question": "When do employees receive their yearly performance bonus?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.4185744452893004,
+          "best_relevance": 0.6,
+          "confidence": "high",
+          "latency_ms": 0.4445000004125177,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "category": "factual",
+          "question": "How many days does the full and final settlement take after the last working day?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.28677214997861533,
+          "best_relevance": 0.75,
+          "confidence": "high",
+          "latency_ms": 0.8529999995516846,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "category": "factual",
+          "question": "How much is the home office allowance per month?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.35248542859756055,
+          "best_relevance": 0.8333333333333334,
+          "confidence": "high",
+          "latency_ms": 0.4931999992550118,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "category": "factual",
+          "question": "What is the referral bonus for roles at level L4 and above?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3809471375042951,
+          "best_relevance": 1.0,
+          "confidence": "high",
+          "latency_ms": 0.4720999995697639,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "category": "factual",
+          "question": "What average interview score does a candidate need to move forward?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3206510806479171,
+          "best_relevance": 1.0,
+          "confidence": "high",
+          "latency_ms": 0.6419000001187669,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "category": "multi_fact",
+          "question": "How many technical interview rounds are there and how long is each?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.42691516116242856,
+          "best_relevance": 0.6,
+          "confidence": "high",
+          "latency_ms": 0.6128000004537171,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "category": "factual",
+          "question": "For how many days is an offer letter valid?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3333411672755505,
+          "best_relevance": 0.8,
+          "confidence": "high",
+          "latency_ms": 0.5136999998285319,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "category": "factual",
+          "question": "What does background verification check?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.20670218932850654,
+          "best_relevance": 0.6666666666666666,
+          "confidence": "high",
+          "latency_ms": 0.35660000048665097,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "category": "factual",
+          "question": "What is the target time-to-hire?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.45912177476698074,
+          "best_relevance": 1.0,
+          "confidence": "high",
+          "latency_ms": 0.3217000003132853,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "category": "multi_fact",
+          "question": "Who founded Lumina Dynamics and in which year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "context_relevance": 0.5377929749280314,
+          "best_relevance": 1.0,
+          "confidence": "high",
+          "latency_ms": 0.40019999960350106,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "category": "factual",
+          "question": "Which office has the most employees?",
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "context_relevance": 0.312903330946129,
+          "best_relevance": 1.0,
+          "confidence": "high",
+          "latency_ms": 0.38069999936851673,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "category": "factual",
+          "question": "What revenue did the company report for the financial year ending 31 March 2026?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2696753768302617,
+          "best_relevance": 1.0,
+          "confidence": "high",
+          "latency_ms": 0.7232999996631406,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "category": "exact_term",
+          "question": "Who is the Chief Financial Officer?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.21840180785544847,
+          "best_relevance": 1.0,
+          "confidence": "high",
+          "latency_ms": 0.35910000042349566,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "category": "factual",
+          "question": "What is the maximum hotel reimbursement per night in metro cities?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.34292145246524175,
+          "best_relevance": 0.7142857142857143,
+          "confidence": "high",
+          "latency_ms": 0.5897000000913977,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "category": "paraphrase",
+          "question": "How fast must I tell IT if my work laptop goes missing?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.3333333333333333,
+          "context_relevance": 0.28134222361129585,
+          "best_relevance": 0.5,
+          "confidence": "medium",
+          "latency_ms": 0.567600000067614,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "category": "factual",
+          "question": "How much is the annual learning budget per employee?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3500899093609916,
+          "best_relevance": 0.6666666666666666,
+          "confidence": "high",
+          "latency_ms": 0.5498000000443426,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "category": "factual",
+          "question": "How many characters must a password have at minimum?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.13852548035846773,
+          "best_relevance": 0.6,
+          "confidence": "high",
+          "latency_ms": 0.4540999998425832,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q26",
+          "category": "factual",
+          "question": "Who has to approve an expense claim of INR 50,000?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3662887683339916,
+          "best_relevance": 0.6666666666666666,
+          "confidence": "high",
+          "latency_ms": 0.6333999999696971,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q27",
+          "category": "factual",
+          "question": "How many API requests per minute does the Standard plan allow?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.336971423690002,
+          "best_relevance": 1.0,
+          "confidence": "high",
+          "latency_ms": 0.6675999993603909,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q28",
+          "category": "exact_term",
+          "question": "What does error code E2004 mean?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.22371388566549077,
+          "best_relevance": 1.0,
+          "confidence": "high",
+          "latency_ms": 0.4189000001133536,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "category": "factual",
+          "question": "How many times is a failed webhook delivery retried?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.368381818564899,
+          "best_relevance": 0.8333333333333334,
+          "confidence": "high",
+          "latency_ms": 1.037999999425665,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "category": "factual",
+          "question": "How long are database backups kept?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.32621455846817354,
+          "best_relevance": 0.75,
+          "confidence": "high",
+          "latency_ms": 0.4099000007045106,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q31",
+          "category": "factual",
+          "question": "How quickly does the on-call engineer respond to a SEV1 incident?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3342532648773614,
+          "best_relevance": 0.8333333333333334,
+          "confidence": "high",
+          "latency_ms": 0.47790000007807976,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "category": "paraphrase",
+          "question": "How do I verify that a webhook really came from the platform?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.20763161334547003,
+          "best_relevance": 0.6,
+          "confidence": "high",
+          "latency_ms": 0.517299999955867,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "precision@k": 0.2,
+      "recall@k": 1.0,
+      "hit_rate@k": 1.0,
+      "mrr": 0.9270833333333334,
+      "context_relevance_proxy": 0.3792996593278847,
+      "avg_latency_ms": 83.3869375000802,
+      "p95_latency_ms": 205.39319999988948,
+      "rows": [
+        {
+          "id": "q01",
+          "category": "factual",
+          "question": "How many days of paid annual leave does a full-time employee get each year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5132450998416107,
+          "best_relevance": 0.6353499615192413,
+          "confidence": "high",
+          "latency_ms": 64.69919999926788,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "category": "paraphrase",
+          "question": "How much vacation time do staff receive annually?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "context_relevance": 0.32561258504876484,
+          "best_relevance": 0.39715975522994995,
+          "confidence": "medium",
+          "latency_ms": 31.974800000170944,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "category": "factual",
+          "question": "How many unused leave days can be carried forward to the next year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5432130300217157,
+          "best_relevance": 0.7240341365337373,
+          "confidence": "high",
+          "latency_ms": 109.63200000060169,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "category": "factual",
+          "question": "How long is maternity leave for the first two children?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.43299424846063517,
+          "best_relevance": 0.7215696632862092,
+          "confidence": "high",
+          "latency_ms": 545.0866999999562,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "category": "multi_fact",
+          "question": "How long is the probation period and can it be extended?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3503385483555801,
+          "best_relevance": 0.6461854159832001,
+          "confidence": "high",
+          "latency_ms": 36.47520000049553,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "category": "factual",
+          "question": "What notice period applies to employees at level L4 and above?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.42151030347998597,
+          "best_relevance": 0.6889281868934631,
+          "confidence": "high",
+          "latency_ms": 205.39319999988948,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "category": "factual",
+          "question": "On which days do employees work from the office under the hybrid model?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "context_relevance": 0.505691022271585,
+          "best_relevance": 0.7060960948467254,
+          "confidence": "high",
+          "latency_ms": 43.82590000022901,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "category": "factual",
+          "question": "How quickly does the Internal Committee acknowledge a harassment complaint?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3356125315685837,
+          "best_relevance": 0.6343705475330352,
+          "confidence": "high",
+          "latency_ms": 50.8761000000959,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "category": "paraphrase",
+          "question": "When do employees receive their yearly performance bonus?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.4254345981629849,
+          "best_relevance": 0.6534591841697692,
+          "confidence": "high",
+          "latency_ms": 44.56010000012611,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "category": "factual",
+          "question": "How many days does the full and final settlement take after the last working day?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.39541462931334265,
+          "best_relevance": 0.631978565454483,
+          "confidence": "high",
+          "latency_ms": 42.858699999669625,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "category": "factual",
+          "question": "How much is the home office allowance per month?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.38458165443028836,
+          "best_relevance": 0.7158575415611268,
+          "confidence": "high",
+          "latency_ms": 131.45000000076834,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "category": "factual",
+          "question": "What is the referral bonus for roles at level L4 and above?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.4386421121689296,
+          "best_relevance": 0.7259547173976899,
+          "confidence": "high",
+          "latency_ms": 36.02540000065346,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "category": "factual",
+          "question": "What average interview score does a candidate need to move forward?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3895367094413357,
+          "best_relevance": 0.6937689423561096,
+          "confidence": "high",
+          "latency_ms": 54.584800000156974,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "category": "multi_fact",
+          "question": "How many technical interview rounds are there and how long is each?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5501603894106062,
+          "best_relevance": 0.6640744137763976,
+          "confidence": "high",
+          "latency_ms": 48.696799999561335,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "category": "factual",
+          "question": "For how many days is an offer letter valid?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3522362788144438,
+          "best_relevance": 0.5542289876937867,
+          "confidence": "high",
+          "latency_ms": 52.02669999926002,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "category": "factual",
+          "question": "What does background verification check?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2767047310320211,
+          "best_relevance": 0.5632746696472168,
+          "confidence": "high",
+          "latency_ms": 32.19630000057805,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "category": "factual",
+          "question": "What is the target time-to-hire?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.45912177476698074,
+          "best_relevance": 0.7616689443588257,
+          "confidence": "high",
+          "latency_ms": 54.605299999821,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "category": "multi_fact",
+          "question": "Who founded Lumina Dynamics and in which year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.3333333333333333,
+          "context_relevance": 0.5452099679073588,
+          "best_relevance": 0.693191409111023,
+          "confidence": "high",
+          "latency_ms": 27.359799999430834,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "category": "factual",
+          "question": "Which office has the most employees?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.3333333333333333,
+          "context_relevance": 0.34850714133814503,
+          "best_relevance": 0.5513742029666902,
+          "confidence": "high",
+          "latency_ms": 28.879399999823363,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "category": "factual",
+          "question": "What revenue did the company report for the financial year ending 31 March 2026?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2965349540698901,
+          "best_relevance": 0.6345538437366486,
+          "confidence": "high",
+          "latency_ms": 72.04820000060863,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "category": "exact_term",
+          "question": "Who is the Chief Financial Officer?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.25761351743706384,
+          "best_relevance": 0.6086661100387574,
+          "confidence": "high",
+          "latency_ms": 27.504000000590167,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "category": "factual",
+          "question": "What is the maximum hotel reimbursement per night in metro cities?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3820165376718415,
+          "best_relevance": 0.6172768303326198,
+          "confidence": "high",
+          "latency_ms": 41.25509999994392,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "category": "paraphrase",
+          "question": "How fast must I tell IT if my work laptop goes missing?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2951721888333885,
+          "best_relevance": 0.4309603631496429,
+          "confidence": "medium",
+          "latency_ms": 136.49119999990944,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "category": "factual",
+          "question": "How much is the annual learning budget per employee?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.376824115644162,
+          "best_relevance": 0.6414088010787964,
+          "confidence": "high",
+          "latency_ms": 53.475300000172865,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "category": "factual",
+          "question": "How many characters must a password have at minimum?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2287342726991927,
+          "best_relevance": 0.5463232624530793,
+          "confidence": "medium",
+          "latency_ms": 32.566099999712605,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q26",
+          "category": "factual",
+          "question": "Who has to approve an expense claim of INR 50,000?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3916766762293309,
+          "best_relevance": 0.6000783741474152,
+          "confidence": "high",
+          "latency_ms": 295.5050000000483,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q27",
+          "category": "factual",
+          "question": "How many API requests per minute does the Standard plan allow?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3876910237449075,
+          "best_relevance": 0.7860710382461549,
+          "confidence": "high",
+          "latency_ms": 51.7388000007486,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q28",
+          "category": "exact_term",
+          "question": "What does error code E2004 mean?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2693143056671456,
+          "best_relevance": 0.5836883187294006,
+          "confidence": "high",
+          "latency_ms": 38.04610000042885,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "category": "factual",
+          "question": "How many times is a failed webhook delivery retried?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.39163838830397896,
+          "best_relevance": 0.6674278616905213,
+          "confidence": "high",
+          "latency_ms": 123.9477999997689,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "category": "factual",
+          "question": "How long are database backups kept?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.29322434087173865,
+          "best_relevance": 0.6859376609325409,
+          "confidence": "high",
+          "latency_ms": 55.56410000008327,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q31",
+          "category": "factual",
+          "question": "How quickly does the on-call engineer respond to a SEV1 incident?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3342532648773614,
+          "best_relevance": 0.7027518510818482,
+          "confidence": "high",
+          "latency_ms": 54.56729999968957,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "category": "paraphrase",
+          "question": "How do I verify that a webhook really came from the platform?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.23912815660740935,
+          "best_relevance": 0.523351149559021,
+          "confidence": "medium",
+          "latency_ms": 44.466600000305334,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid + rerank": {
+      "precision@k": 0.2,
+      "recall@k": 1.0,
+      "hit_rate@k": 1.0,
+      "mrr": 0.9765625,
+      "context_relevance_proxy": 0.37275703525286685,
+      "avg_latency_ms": 990.2510812500225,
+      "p95_latency_ms": 1367.0943000006446,
+      "rows": [
+        {
+          "id": "q01",
+          "category": "factual",
+          "question": "How many days of paid annual leave does a full-time employee get each year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5132450998416107,
+          "best_relevance": 0.6353499615192413,
+          "confidence": "high",
+          "latency_ms": 2090.3978000005736,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "category": "paraphrase",
+          "question": "How much vacation time do staff receive annually?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.25,
+          "context_relevance": 0.3972935397361267,
+          "best_relevance": 0.39715975522994995,
+          "confidence": "medium",
+          "latency_ms": 883.7343000004694,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "category": "factual",
+          "question": "How many unused leave days can be carried forward to the next year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5064173512411184,
+          "best_relevance": 0.7240341365337373,
+          "confidence": "high",
+          "latency_ms": 867.2312999997303,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "category": "factual",
+          "question": "How long is maternity leave for the first two children?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.4027718971683235,
+          "best_relevance": 0.7215696632862092,
+          "confidence": "high",
+          "latency_ms": 846.1723999998867,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "category": "multi_fact",
+          "question": "How long is the probation period and can it be extended?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3571533545001104,
+          "best_relevance": 0.6461854159832001,
+          "confidence": "high",
+          "latency_ms": 912.7100000005157,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "category": "factual",
+          "question": "What notice period applies to employees at level L4 and above?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3655335847759136,
+          "best_relevance": 0.6889281868934631,
+          "confidence": "high",
+          "latency_ms": 988.6787000004915,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "category": "factual",
+          "question": "On which days do employees work from the office under the hybrid model?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.48377191054559915,
+          "best_relevance": 0.7060960948467254,
+          "confidence": "high",
+          "latency_ms": 907.7818000005209,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "category": "factual",
+          "question": "How quickly does the Internal Committee acknowledge a harassment complaint?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.38452914629976503,
+          "best_relevance": 0.6343705475330352,
+          "confidence": "high",
+          "latency_ms": 1367.0943000006446,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "category": "paraphrase",
+          "question": "When do employees receive their yearly performance bonus?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.4224080195375438,
+          "best_relevance": 0.6534591841697692,
+          "confidence": "high",
+          "latency_ms": 929.5109999993656,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "category": "factual",
+          "question": "How many days does the full and final settlement take after the last working day?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.34744069521909593,
+          "best_relevance": 0.631978565454483,
+          "confidence": "high",
+          "latency_ms": 904.3423999992228,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "category": "factual",
+          "question": "How much is the home office allowance per month?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.39687831531853124,
+          "best_relevance": 0.7158575415611268,
+          "confidence": "high",
+          "latency_ms": 896.5673000002425,
+          "retrieved": [
+            {
+              "file": "hr_policy.pdf",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "category": "factual",
+          "question": "What is the referral bonus for roles at level L4 and above?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.40005597896323464,
+          "best_relevance": 0.7259547173976899,
+          "confidence": "high",
+          "latency_ms": 1033.8539999993372,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "category": "factual",
+          "question": "What average interview score does a candidate need to move forward?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.35970012926790446,
+          "best_relevance": 0.6937689423561096,
+          "confidence": "high",
+          "latency_ms": 1161.8811999996979,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "category": "multi_fact",
+          "question": "How many technical interview rounds are there and how long is each?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5501603894106062,
+          "best_relevance": 0.6640744137763976,
+          "confidence": "high",
+          "latency_ms": 993.6207999999169,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "category": "factual",
+          "question": "For how many days is an offer letter valid?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3482806864585956,
+          "best_relevance": 0.5542289876937867,
+          "confidence": "high",
+          "latency_ms": 2408.5095000000365,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "category": "factual",
+          "question": "What does background verification check?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2394601650650759,
+          "best_relevance": 0.5632746696472168,
+          "confidence": "high",
+          "latency_ms": 1063.5474000000613,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "category": "factual",
+          "question": "What is the target time-to-hire?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.49408504169131096,
+          "best_relevance": 0.7616689443588257,
+          "confidence": "high",
+          "latency_ms": 766.1883000000671,
+          "retrieved": [
+            {
+              "file": "recruitment_process.docx",
+              "relevant": true
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "category": "multi_fact",
+          "question": "Who founded Lumina Dynamics and in which year?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.5358705917815776,
+          "best_relevance": 0.693191409111023,
+          "confidence": "high",
+          "latency_ms": 874.5144000004075,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "category": "factual",
+          "question": "Which office has the most employees?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3488841075615971,
+          "best_relevance": 0.5513742029666902,
+          "confidence": "high",
+          "latency_ms": 864.8930999997901,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "category": "factual",
+          "question": "What revenue did the company report for the financial year ending 31 March 2026?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2965349540698901,
+          "best_relevance": 0.6345538437366486,
+          "confidence": "high",
+          "latency_ms": 920.1239000003625,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "category": "exact_term",
+          "question": "Who is the Chief Financial Officer?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.25252896214236553,
+          "best_relevance": 0.6086661100387574,
+          "confidence": "high",
+          "latency_ms": 746.0720999997648,
+          "retrieved": [
+            {
+              "file": "company_overview.txt",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "category": "factual",
+          "question": "What is the maximum hotel reimbursement per night in metro cities?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.34814545980563977,
+          "best_relevance": 0.6172768303326198,
+          "confidence": "high",
+          "latency_ms": 858.791900000142,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "category": "paraphrase",
+          "question": "How fast must I tell IT if my work laptop goes missing?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2779073956934643,
+          "best_relevance": 0.4309603631496429,
+          "confidence": "medium",
+          "latency_ms": 827.9371999997238,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "category": "factual",
+          "question": "How much is the annual learning budget per employee?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3953838499042313,
+          "best_relevance": 0.6414088010787964,
+          "confidence": "high",
+          "latency_ms": 832.333600000311,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "company_overview.txt",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "category": "factual",
+          "question": "How many characters must a password have at minimum?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2160248617842114,
+          "best_relevance": 0.5463232624530793,
+          "confidence": "medium",
+          "latency_ms": 851.519300000291,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q26",
+          "category": "factual",
+          "question": "Who has to approve an expense claim of INR 50,000?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.3662887683339916,
+          "best_relevance": 0.6000783741474152,
+          "confidence": "high",
+          "latency_ms": 590.6512999999904,
+          "retrieved": [
+            {
+              "file": "employee_handbook.md",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q27",
+          "category": "factual",
+          "question": "How many API requests per minute does the Standard plan allow?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.37011586013104075,
+          "best_relevance": 0.7860710382461549,
+          "confidence": "high",
+          "latency_ms": 846.7443999998068,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q28",
+          "category": "exact_term",
+          "question": "What does error code E2004 mean?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2781762747548152,
+          "best_relevance": 0.5836883187294006,
+          "confidence": "high",
+          "latency_ms": 836.8689999997514,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "category": "factual",
+          "question": "How many times is a failed webhook delivery retried?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.382339964140452,
+          "best_relevance": 0.6674278616905213,
+          "confidence": "high",
+          "latency_ms": 1350.615999999718,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "category": "factual",
+          "question": "How long are database backups kept?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.30090550582147607,
+          "best_relevance": 0.6859376609325409,
+          "confidence": "high",
+          "latency_ms": 887.1355000001131,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "employee_handbook.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q31",
+          "category": "factual",
+          "question": "How quickly does the on-call engineer respond to a SEV1 incident?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.36833070739498386,
+          "best_relevance": 0.7027518510818482,
+          "confidence": "high",
+          "latency_ms": 698.3824999997523,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "recruitment_process.docx",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "hr_policy.pdf",
+              "relevant": false
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "category": "paraphrase",
+          "question": "How do I verify that a webhook really came from the platform?",
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "context_relevance": 0.2216025597315367,
+          "best_relevance": 0.523351149559021,
+          "confidence": "medium",
+          "latency_ms": 679.627900000014,
+          "retrieved": [
+            {
+              "file": "technical_documentation.md",
+              "relevant": true
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            },
+            {
+              "file": "technical_documentation.md",
+              "relevant": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hybrid_by_category": {
+    "exact_term": {
+      "n": 2,
+      "hit_rate": 1.0,
+      "mrr": 1.0
+    },
+    "factual": {
+      "n": 23,
+      "hit_rate": 1.0,
+      "mrr": 0.9492753623188406
+    },
+    "multi_fact": {
+      "n": 3,
+      "hit_rate": 1.0,
+      "mrr": 0.7777777777777778
+    },
+    "paraphrase": {
+      "n": 4,
+      "hit_rate": 1.0,
+      "mrr": 0.875
+    }
+  },
+  "calibration": {
+    "answerable": {
+      "n": 32,
+      "min": 0.39715975522994995,
+      "median": 0.6461854159832001,
+      "max": 0.7860710382461549
+    },
+    "unanswerable": {
+      "n": 6,
+      "min": 0.06000000000000001,
+      "median": 0.3559771132469177,
+      "max": 0.6292547106742858
+    },
+    "table": [
+      {
+        "threshold": 0.1,
+        "answerable_accepted": 1.0,
+        "unanswerable_refused": 0.16666666666666666,
+        "balanced_accuracy": 0.5833333333333334
+      },
+      {
+        "threshold": 0.15,
+        "answerable_accepted": 1.0,
+        "unanswerable_refused": 0.16666666666666666,
+        "balanced_accuracy": 0.5833333333333334
+      },
+      {
+        "threshold": 0.2,
+        "answerable_accepted": 1.0,
+        "unanswerable_refused": 0.3333333333333333,
+        "balanced_accuracy": 0.6666666666666666
+      },
+      {
+        "threshold": 0.25,
+        "answerable_accepted": 1.0,
+        "unanswerable_refused": 0.3333333333333333,
+        "balanced_accuracy": 0.6666666666666666
+      },
+      {
+        "threshold": 0.3,
+        "answerable_accepted": 1.0,
+        "unanswerable_refused": 0.3333333333333333,
+        "balanced_accuracy": 0.6666666666666666
+      },
+      {
+        "threshold": 0.35,
+        "answerable_accepted": 1.0,
+        "unanswerable_refused": 0.3333333333333333,
+        "balanced_accuracy": 0.6666666666666666
+      },
+      {
+        "threshold": 0.4,
+        "answerable_accepted": 0.96875,
+        "unanswerable_refused": 0.6666666666666666,
+        "balanced_accuracy": 0.8177083333333333
+      },
+      {
+        "threshold": 0.45,
+        "answerable_accepted": 0.9375,
+        "unanswerable_refused": 0.8333333333333334,
+        "balanced_accuracy": 0.8854166666666667
+      },
+      {
+        "threshold": 0.5,
+        "answerable_accepted": 0.9375,
+        "unanswerable_refused": 0.8333333333333334,
+        "balanced_accuracy": 0.8854166666666667
+      },
+      {
+        "threshold": 0.55,
+        "answerable_accepted": 0.875,
+        "unanswerable_refused": 0.8333333333333334,
+        "balanced_accuracy": 0.8541666666666667
+      },
+      {
+        "threshold": 0.6,
+        "answerable_accepted": 0.75,
+        "unanswerable_refused": 0.8333333333333334,
+        "balanced_accuracy": 0.7916666666666667
+      }
+    ],
+    "configured": {
+      "min_relevance": 0.3,
+      "confidence_medium": 0.38,
+      "confidence_high": 0.55
+    },
+    "confidence_labels_answerable": {
+      "high": 28,
+      "medium": 4,
+      "low": 0,
+      "none": 0
+    },
+    "confidence_labels_unanswerable": {
+      "high": 1,
+      "medium": 1,
+      "low": 4,
+      "none": 0
+    },
+    "unanswerable_rows": [
+      {
+        "id": "u01",
+        "category": "in_domain",
+        "question": "How many stock options does a new joiner receive?",
+        "best_relevance": 0.3744786024093628,
+        "confidence": "low"
+      },
+      {
+        "id": "u02",
+        "category": "in_domain",
+        "question": "What is the monthly price of the Enterprise plan?",
+        "best_relevance": 0.40918567180633547,
+        "confidence": "medium"
+      },
+      {
+        "id": "u03",
+        "category": "in_domain",
+        "question": "Which programming language is the LuminaFlow workflow engine written in?",
+        "best_relevance": 0.6292547106742858,
+        "confidence": "high"
+      },
+      {
+        "id": "u04",
+        "category": "in_domain",
+        "question": "What is the company policy on paying salaries in cryptocurrency?",
+        "best_relevance": 0.3559771132469177,
+        "confidence": "low"
+      },
+      {
+        "id": "u05",
+        "category": "out_of_domain",
+        "question": "Who won the football World Cup in 2022?",
+        "best_relevance": 0.06000000000000001,
+        "confidence": "low"
+      },
+      {
+        "id": "u06",
+        "category": "out_of_domain",
+        "question": "What is the capital city of Australia?",
+        "best_relevance": 0.17818762063980104,
+        "confidence": "low"
+      }
+    ]
+  },
+  "followups": {
+    "raw follow-up (no rewriting)": {
+      "hit_rate@k": 1.0,
+      "mrr": 0.6458333333333334,
+      "rows": [
+        {
+          "id": "f01",
+          "question": "Can unused days be carried forward?",
+          "rewritten": "Can unused days be carried forward?",
+          "hit": 1.0,
+          "rr": 1.0
+        },
+        {
+          "id": "f02",
+          "question": "And what about the Enterprise plan?",
+          "rewritten": "And what about the Enterprise plan?",
+          "hit": 1.0,
+          "rr": 0.3333333333333333
+        },
+        {
+          "id": "f03",
+          "question": "Can it be extended?",
+          "rewritten": "Can it be extended?",
+          "hit": 1.0,
+          "rr": 1.0
+        },
+        {
+          "id": "f04",
+          "question": "And who runs finance?",
+          "rewritten": "And who runs finance?",
+          "hit": 1.0,
+          "rr": 0.25
+        }
+      ]
+    },
+    "heuristic (previous question + follow-up)": {
+      "hit_rate@k": 1.0,
+      "mrr": 1.0,
+      "rows": [
+        {
+          "id": "f01",
+          "question": "Can unused days be carried forward?",
+          "rewritten": "How many days of annual leave do employees get? Can unused days be carried forward?",
+          "hit": 1.0,
+          "rr": 1.0
+        },
+        {
+          "id": "f02",
+          "question": "And what about the Enterprise plan?",
+          "rewritten": "How many API requests per minute does the Standard plan allow? And what about the Enterprise plan?",
+          "hit": 1.0,
+          "rr": 1.0
+        },
+        {
+          "id": "f03",
+          "question": "Can it be extended?",
+          "rewritten": "How long is the probation period? Can it be extended?",
+          "hit": 1.0,
+          "rr": 1.0
+        },
+        {
+          "id": "f04",
+          "question": "And who runs finance?",
+          "rewritten": "Who is the Chief Technology Officer? And who runs finance?",
+          "hit": 1.0,
+          "rr": 1.0
+        }
+      ]
+    }
+  },
+  "answers": {
+    "n_answerable": 3,
+    "n_unanswerable": 6,
+    "answer_rate_on_answerable": 1.0,
+    "answer_coverage": 1.0,
+    "groundedness_proxy": 0.9555555555555556,
+    "citation_rate": 1.0,
+    "cited_expected_document_rate": 1.0,
+    "correct_refusal_rate": 1.0,
+    "avg_llm_ms": 314037.4949999999,
+    "avg_total_ms": 316404.7064333333,
+    "p95_total_ms": 463995.59540000063,
+    "rows": [
+      {
+        "id": "q01",
+        "question": "How many days of paid annual leave does a full-time employee get each year?",
+        "status": "answered",
+        "answer": "According to excerpt [1], every full-time employee is entitled to 24 days of paid annual leave per calendar year.",
+        "answer_coverage": 1.0,
+        "groundedness": 0.8666666666666667,
+        "has_citation": true,
+        "sources": [
+          "hr_policy.pdf"
+        ],
+        "cited_expected_doc": true,
+        "llm_ms": 463901.56709999975,
+        "total_ms": 463995.59540000063,
+        "snippets": 5
+      },
+      {
+        "id": "q02",
+        "question": "How much vacation time do staff receive annually?",
+        "status": "answered",
+        "answer": "Full-time employees receive 24 days of paid annual leave per calendar year [2].",
+        "answer_coverage": 1.0,
+        "groundedness": 1.0,
+        "has_citation": true,
+        "sources": [
+          "hr_policy.pdf"
+        ],
+        "cited_expected_doc": true,
+        "llm_ms": 193093.7563999996,
+        "total_ms": 197299.55770000015,
+        "snippets": 5
+      },
+      {
+        "id": "q03",
+        "question": "How many unused leave days can be carried forward to the next year?",
+        "status": "answered",
+        "answer": "Unused annual leave can be carried forward to the next year up to a maximum of 10 days [1].",
+        "answer_coverage": 1.0,
+        "groundedness": 1.0,
+        "has_citation": true,
+        "sources": [
+          "hr_policy.pdf"
+        ],
+        "cited_expected_doc": true,
+        "llm_ms": 285117.1615000003,
+        "total_ms": 287918.966199999,
+        "snippets": 5
+      }
+    ],
+    "refusal_rows": [
+      {
+        "id": "u01",
+        "category": "in_domain",
+        "question": "How many stock options does a new joiner receive?",
+        "status": "no_answer",
+        "refused": true,
+        "answer": "I couldn't find that information in the uploaded documents."
+      },
+      {
+        "id": "u02",
+        "category": "in_domain",
+        "question": "What is the monthly price of the Enterprise plan?",
+        "status": "no_answer",
+        "refused": true,
+        "answer": "I couldn't find that information in the uploaded documents."
+      },
+      {
+        "id": "u03",
+        "category": "in_domain",
+        "question": "Which programming language is the LuminaFlow workflow engine written in?",
+        "status": "no_answer",
+        "refused": true,
+        "answer": "I couldn't find that information in the uploaded documents."
+      },
+      {
+        "id": "u04",
+        "category": "in_domain",
+        "question": "What is the company policy on paying salaries in cryptocurrency?",
+        "status": "no_answer",
+        "refused": true,
+        "answer": "I couldn't find that information in the uploaded documents."
+      },
+      {
+        "id": "u05",
+        "category": "out_of_domain",
+        "question": "Who won the football World Cup in 2022?",
+        "status": "no_answer",
+        "refused": true,
+        "answer": "I couldn't find that information in the uploaded documents."
+      },
+      {
+        "id": "u06",
+        "category": "out_of_domain",
+        "question": "What is the capital city of Australia?",
+        "status": "no_answer",
+        "refused": true,
+        "answer": "I couldn't find that information in the uploaded documents."
+      }
+    ]
+  }
+}

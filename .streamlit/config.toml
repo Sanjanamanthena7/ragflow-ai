@@ -1,0 +1,33 @@
+[server]
+headless = true
+# Upper bound for the browser widget. The Documents page shows the API's real limit
+# (MAX_UPLOAD_MB, 25 by default); raise this value too if you raise that setting above 200.
+maxUploadSize = 200
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+# Both themes are available from the menu in the top-right corner: Settings -> Theme
+# (Light, Dark, or "Use system setting").
+[theme.light]
+primaryColor = "#5B5BD6"
+backgroundColor = "#F5F6FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1B1F3B"
+borderColor = "#DADCEB"
+linkColor = "#4747C2"
+codeBackgroundColor = "#ECEEF8"
+baseRadius = "0.75rem"
+font = "sans-serif"
+
+[theme.dark]
+primaryColor = "#8F8FFF"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#141A2E"
+textColor = "#E8EAF6"
+borderColor = "#2A3150"
+linkColor = "#A5A5FF"
+codeBackgroundColor = "#1B2240"
+baseRadius = "0.75rem"
+font = "sans-serif"

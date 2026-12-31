@@ -1,0 +1,6 @@
+# Development and test dependencies.
+# Install AFTER the runtime requirements:
+#   pip install -r requirements.txt          (or the two-step requirements-no-onnx.txt route)
+#   pip install -r requirements-dev.txt
+pytest==9.2.0
+httpx==0.29.0

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 600" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">RAGFlow AI architecture</title>
+  <desc id="d">A browser talks to a Streamlit frontend, which calls a FastAPI backend. The backend uses SQLite, a file store, ChromaDB, a BM25 keyword index, a sentence-transformer embedder, an optional reranker and an Ollama language model.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475069"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#5B5BD6; stroke-width:1.6; rx:10; }
+      .store { fill:#eef0ff; stroke:#5B5BD6; stroke-width:1.6; }
+      .opt { fill:#ffffff; stroke:#8a90a6; stroke-width:1.4; stroke-dasharray:6 4; rx:10; }
+      .group { fill:#f6f7fd; stroke:#c9cdea; stroke-width:1.2; rx:14; }
+      .t { font-size:15px; font-weight:600; fill:#1B1F3B; }
+      .s { font-size:12px; fill:#475069; }
+      .g { font-size:13px; font-weight:600; fill:#5B5BD6; letter-spacing:.5px; }
+      .line { stroke:#475069; stroke-width:1.6; fill:none; marker-end:url(#arrow); }
+      .dash { stroke:#8a90a6; stroke-width:1.4; fill:none; stroke-dasharray:6 4; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <rect width="980" height="600" fill="#ffffff"/>
+
+  <!-- User and frontend -->
+  <rect class="box" x="30" y="40" width="150" height="60"/>
+  <text class="t" x="105" y="68" text-anchor="middle">User</text>
+  <text class="s" x="105" y="86" text-anchor="middle">web browser</text>
+
+  <rect class="box" x="30" y="170" width="150" height="90"/>
+  <text class="t" x="105" y="203" text-anchor="middle">Streamlit UI</text>
+  <text class="s" x="105" y="222" text-anchor="middle">Dashboard · Documents</text>
+  <text class="s" x="105" y="238" text-anchor="middle">Chat · Analytics · Settings</text>
+  <path class="line" d="M105,100 L105,170"/>
+
+  <!-- Backend group -->
+  <rect class="group" x="230" y="24" width="720" height="552"/>
+  <text class="g" x="250" y="50">FASTAPI BACKEND  (port 8000)</text>
+
+  <rect class="box" x="260" y="70" width="200" height="70"/>
+  <text class="t" x="360" y="98" text-anchor="middle">API routers</text>
+  <text class="s" x="360" y="118" text-anchor="middle">auth · documents · chat</text>
+  <text class="s" x="360" y="132" text-anchor="middle">analytics · settings · system</text>
+  <path class="line" d="M180,215 L220,215 L220,105 L260,105"/>
+  <text class="s" x="112" y="282" text-anchor="middle">HTTP + bearer token</text>
+
+  <rect class="box" x="520" y="70" width="200" height="70"/>
+  <text class="t" x="620" y="98" text-anchor="middle">Services</text>
+  <text class="s" x="620" y="118" text-anchor="middle">use-case logic, background</text>
+  <text class="s" x="620" y="132" text-anchor="middle">ingestion worker</text>
+  <path class="line" d="M460,105 L520,105"/>
+
+  <!-- Storage -->
+  <path class="store" d="M760,72 v54 a60,10 0 0 0 120,0 v-54 a60,10 0 0 0 -120,0 a60,10 0 0 0 120,0"/>
+  <text class="t" x="820" y="106" text-anchor="middle">SQLite</text>
+  <text class="s" x="820" y="123" text-anchor="middle">users · docs · chats</text>
+  <path class="line" d="M720,95 L760,95"/>
+
+  <path class="store" d="M760,160 v44 a60,10 0 0 0 120,0 v-44 a60,10 0 0 0 -120,0 a60,10 0 0 0 120,0"/>
+  <text class="t" x="820" y="190" text-anchor="middle">Uploads</text>
+  <text class="s" x="820" y="206" text-anchor="middle">UUID-named files</text>
+  <path class="line" d="M690,140 L690,185 L760,185"/>
+
+  <!-- RAG group -->
+  <rect class="group" x="260" y="230" width="660" height="320" style="fill:#ffffff"/>
+  <text class="g" x="280" y="256">RAG LAYER</text>
+  <path class="line" d="M620,140 L620,230"/>
+
+  <rect class="box" x="285" y="275" width="170" height="70"/>
+  <text class="t" x="370" y="303" text-anchor="middle">Load · clean · chunk</text>
+  <text class="s" x="370" y="322" text-anchor="middle">PyMuPDF · python-docx</text>
+  <text class="s" x="370" y="336" text-anchor="middle">recursive splitter</text>
+
+  <rect class="box" x="505" y="275" width="170" height="70"/>
+  <text class="t" x="590" y="303" text-anchor="middle">Embeddings</text>
+  <text class="s" x="590" y="322" text-anchor="middle">Sentence Transformers</text>
+  <text class="s" x="590" y="336" text-anchor="middle">all-MiniLM-L6-v2</text>
+  <path class="line" d="M455,310 L505,310"/>
+
+  <path class="store" d="M730,272 v52 a65,10 0 0 0 130,0 v-52 a65,10 0 0 0 -130,0 a65,10 0 0 0 130,0"/>
+  <text class="t" x="795" y="306" text-anchor="middle">ChromaDB</text>
+  <text class="s" x="795" y="323" text-anchor="middle">vectors + metadata</text>
+  <path class="line" d="M675,310 L730,310"/>
+
+  <rect class="box" x="285" y="385" width="170" height="70"/>
+  <text class="t" x="370" y="413" text-anchor="middle">Query rewriter</text>
+  <text class="s" x="370" y="432" text-anchor="middle">follow-up → standalone</text>
+  <text class="s" x="370" y="446" text-anchor="middle">question</text>
+
+  <rect class="box" x="505" y="385" width="170" height="70"/>
+  <text class="t" x="590" y="413" text-anchor="middle">Hybrid retriever</text>
+  <text class="s" x="590" y="432" text-anchor="middle">semantic + BM25 keyword</text>
+  <text class="s" x="590" y="446" text-anchor="middle">fused with RRF</text>
+  <path class="line" d="M455,420 L505,420"/>
+  <path class="line" d="M650,385 C690,360 760,360 780,330"/>
+
+  <rect class="opt" x="730" y="385" width="170" height="70"/>
+  <text class="t" x="815" y="413" text-anchor="middle">Reranker (optional)</text>
+  <text class="s" x="815" y="432" text-anchor="middle">cross-encoder</text>
+  <text class="s" x="815" y="446" text-anchor="middle">reorders top candidates</text>
+  <path class="dash" d="M675,420 L730,420"/>
+
+  <rect class="box" x="285" y="480" width="250" height="52"/>
+  <text class="t" x="410" y="504" text-anchor="middle">Prompt + context budget</text>
+  <text class="s" x="410" y="521" text-anchor="middle">relevance gate · numbered excerpts</text>
+  <path class="line" d="M590,455 L590,468 L410,468 L410,480"/>
+
+  <rect class="box" x="585" y="480" width="150" height="52"/>
+  <text class="t" x="660" y="504" text-anchor="middle">Ollama LLM</text>
+  <text class="s" x="660" y="521" text-anchor="middle">qwen3:4b (local)</text>
+  <path class="line" d="M535,506 L585,506"/>
+
+  <rect class="box" x="760" y="480" width="140" height="52"/>
+  <text class="t" x="830" y="504" text-anchor="middle">Citation check</text>
+  <text class="s" x="830" y="521" text-anchor="middle">answer + sources</text>
+  <path class="line" d="M735,506 L760,506"/>
+</svg>

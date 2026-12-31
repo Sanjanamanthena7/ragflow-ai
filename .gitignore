@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+data/.secret_key
+
+# Runtime data: uploaded documents, vector database, SQLite database
+data/*
+!data/uploads/
+!data/chroma_db/
+data/uploads/*
+data/chroma_db/*
+!data/uploads/.gitkeep
+!data/chroma_db/.gitkeep
+
+# Packaging output
+dist/
+*.zip
+
+# Evaluation scratch data
+evaluation/.work/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Claude Code local state
+.claude/
+
+# Local demo data
+.demo_data/

@@ -1,0 +1,51 @@
+{
+  "description": "Small hand-written evaluation set for the five synthetic sample documents. 'evidence' phrases are copied from the document text; a retrieved chunk is relevant if it comes from 'document' and contains one of them. 'keywords' are facts the final answer should mention.",
+  "questions": [
+    {"id": "q01", "category": "factual", "question": "How many days of paid annual leave does a full-time employee get each year?", "document": "hr_policy.pdf", "evidence": ["24 days of paid annual leave"], "keywords": ["24"]},
+    {"id": "q02", "category": "paraphrase", "question": "How much vacation time do staff receive annually?", "document": "hr_policy.pdf", "evidence": ["24 days of paid annual leave"], "keywords": ["24"]},
+    {"id": "q03", "category": "factual", "question": "How many unused leave days can be carried forward to the next year?", "document": "hr_policy.pdf", "evidence": ["maximum of 10 days"], "keywords": ["10"]},
+    {"id": "q04", "category": "factual", "question": "How long is maternity leave for the first two children?", "document": "hr_policy.pdf", "evidence": ["26 weeks of paid leave"], "keywords": ["26"]},
+    {"id": "q05", "category": "multi_fact", "question": "How long is the probation period and can it be extended?", "document": "hr_policy.pdf", "evidence": ["probation period of 90 days", "extended once by up to 60 days"], "keywords": ["90", "60"]},
+    {"id": "q06", "category": "factual", "question": "What notice period applies to employees at level L4 and above?", "document": "hr_policy.pdf", "evidence": ["60 days for levels L4 and above"], "keywords": ["60"]},
+    {"id": "q07", "category": "factual", "question": "On which days do employees work from the office under the hybrid model?", "document": "hr_policy.pdf", "evidence": ["Tuesday, Wednesday and Thursday"], "keywords": ["Tuesday", "Wednesday", "Thursday"]},
+    {"id": "q08", "category": "factual", "question": "How quickly does the Internal Committee acknowledge a harassment complaint?", "document": "hr_policy.pdf", "evidence": ["within 3 working days"], "keywords": ["3"]},
+    {"id": "q09", "category": "paraphrase", "question": "When do employees receive their yearly performance bonus?", "document": "hr_policy.pdf", "evidence": ["paid in May"], "keywords": ["May"]},
+    {"id": "q10", "category": "factual", "question": "How many days does the full and final settlement take after the last working day?", "document": "hr_policy.pdf", "evidence": ["within 45 days"], "keywords": ["45"]},
+    {"id": "q11", "category": "factual", "question": "How much is the home office allowance per month?", "document": "hr_policy.pdf", "evidence": ["INR 1,500 per month"], "keywords": ["1,500"]},
+    {"id": "q12", "category": "factual", "question": "What is the referral bonus for roles at level L4 and above?", "document": "recruitment_process.docx", "evidence": ["INR 60,000 for L4 and above"], "keywords": ["60,000"]},
+    {"id": "q13", "category": "factual", "question": "What average interview score does a candidate need to move forward?", "document": "recruitment_process.docx", "evidence": ["average score of at least 3.0"], "keywords": ["3.0"]},
+    {"id": "q14", "category": "multi_fact", "question": "How many technical interview rounds are there and how long is each?", "document": "recruitment_process.docx", "evidence": ["two technical interview rounds of 60 minutes"], "keywords": ["two", "60"]},
+    {"id": "q15", "category": "factual", "question": "For how many days is an offer letter valid?", "document": "recruitment_process.docx", "evidence": ["valid for 7 days"], "keywords": ["7"]},
+    {"id": "q16", "category": "factual", "question": "What does background verification check?", "document": "recruitment_process.docx", "evidence": ["identity, education and the last two employers"], "keywords": ["education", "employers"]},
+    {"id": "q17", "category": "factual", "question": "What is the target time-to-hire?", "document": "recruitment_process.docx", "evidence": ["28 days from the approved job requisition"], "keywords": ["28"]},
+    {"id": "q18", "category": "multi_fact", "question": "Who founded Lumina Dynamics and in which year?", "document": "company_overview.txt", "evidence": ["founded in 2016 in Pune, India, by Anika Rao and Vikram Desai"], "keywords": ["Anika Rao", "Vikram Desai", "2016"]},
+    {"id": "q19", "category": "factual", "question": "Which office has the most employees?", "document": "company_overview.txt", "evidence": ["Pune, India: headquarters and the largest engineering centre"], "keywords": ["Pune", "190"]},
+    {"id": "q20", "category": "factual", "question": "What revenue did the company report for the financial year ending 31 March 2026?", "document": "company_overview.txt", "evidence": ["revenue of INR 512 crore"], "keywords": ["512"]},
+    {"id": "q21", "category": "exact_term", "question": "Who is the Chief Financial Officer?", "document": "company_overview.txt", "evidence": ["Daniel Okafor is the Chief Financial Officer"], "keywords": ["Daniel Okafor"]},
+    {"id": "q22", "category": "factual", "question": "What is the maximum hotel reimbursement per night in metro cities?", "document": "employee_handbook.md", "evidence": ["INR 6,000 per night in metro cities"], "keywords": ["6,000"]},
+    {"id": "q23", "category": "paraphrase", "question": "How fast must I tell IT if my work laptop goes missing?", "document": "employee_handbook.md", "evidence": ["within 24 hours"], "keywords": ["24"]},
+    {"id": "q24", "category": "factual", "question": "How much is the annual learning budget per employee?", "document": "employee_handbook.md", "evidence": ["INR 40,000"], "keywords": ["40,000"]},
+    {"id": "q25", "category": "factual", "question": "How many characters must a password have at minimum?", "document": "employee_handbook.md", "evidence": ["at least 14 characters"], "keywords": ["14"]},
+    {"id": "q26", "category": "factual", "question": "Who has to approve an expense claim of INR 50,000?", "document": "employee_handbook.md", "evidence": ["need the department head"], "keywords": ["department head"]},
+    {"id": "q27", "category": "factual", "question": "How many API requests per minute does the Standard plan allow?", "document": "technical_documentation.md", "evidence": ["Standard plan allows 600 requests per minute"], "keywords": ["600"]},
+    {"id": "q28", "category": "exact_term", "question": "What does error code E2004 mean?", "document": "technical_documentation.md", "evidence": ["Workflow run timed out after 15 minutes"], "keywords": ["15 minutes"]},
+    {"id": "q29", "category": "factual", "question": "How many times is a failed webhook delivery retried?", "document": "technical_documentation.md", "evidence": ["retried 5 times"], "keywords": ["5"]},
+    {"id": "q30", "category": "factual", "question": "How long are database backups kept?", "document": "technical_documentation.md", "evidence": ["backups are kept for 35 days"], "keywords": ["35"]},
+    {"id": "q31", "category": "factual", "question": "How quickly does the on-call engineer respond to a SEV1 incident?", "document": "technical_documentation.md", "evidence": ["responds within 15 minutes"], "keywords": ["15 minutes"]},
+    {"id": "q32", "category": "paraphrase", "question": "How do I verify that a webhook really came from the platform?", "document": "technical_documentation.md", "evidence": ["HMAC-SHA256 signature of the raw request body"], "keywords": ["HMAC", "signature"]}
+  ],
+  "unanswerable": [
+    {"id": "u01", "category": "in_domain", "question": "How many stock options does a new joiner receive?"},
+    {"id": "u02", "category": "in_domain", "question": "What is the monthly price of the Enterprise plan?"},
+    {"id": "u03", "category": "in_domain", "question": "Which programming language is the LuminaFlow workflow engine written in?"},
+    {"id": "u04", "category": "in_domain", "question": "What is the company policy on paying salaries in cryptocurrency?"},
+    {"id": "u05", "category": "out_of_domain", "question": "Who won the football World Cup in 2022?"},
+    {"id": "u06", "category": "out_of_domain", "question": "What is the capital city of Australia?"}
+  ],
+  "followups": [
+    {"id": "f01", "history": [["user", "How many days of annual leave do employees get?"], ["assistant", "Full-time employees get 24 days of paid annual leave per year [1]."]], "question": "Can unused days be carried forward?", "document": "hr_policy.pdf", "evidence": ["maximum of 10 days"]},
+    {"id": "f02", "history": [["user", "How many API requests per minute does the Standard plan allow?"], ["assistant", "The Standard plan allows 600 requests per minute [1]."]], "question": "And what about the Enterprise plan?", "document": "technical_documentation.md", "evidence": ["Enterprise plan allows 3,000 requests per minute"]},
+    {"id": "f03", "history": [["user", "How long is the probation period?"], ["assistant", "The probation period is 90 days [1]."]], "question": "Can it be extended?", "document": "hr_policy.pdf", "evidence": ["extended once by up to 60 days"]},
+    {"id": "f04", "history": [["user", "Who is the Chief Technology Officer?"], ["assistant", "Vikram Desai is the Chief Technology Officer and co-founder [1]."]], "question": "And who runs finance?", "document": "company_overview.txt", "evidence": ["Daniel Okafor is the Chief Financial Officer"]}
+  ]
+}
